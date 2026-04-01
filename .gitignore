@@ -1,0 +1,23 @@
+# Секрети та змінні (якщо є)
+*.tfvars
+.env
+teraform.exe
+# Локальні директорії Terraform та кеш провайдерів
+.terraform/
+.terraform.*
+crash.log
+
+# Файли локального стану (на випадок, якщо стан не у S3)
+*.tfstate
+*.tfstate.*
+
+# Згенеровані архіви для AWS Lambda
+*.zip
+
+# Системні файли (для macOS/Windows)
+.DS_Store
+Thumbs.db
+
+# Кеш Python
+__pycache__/
+*.pyc
